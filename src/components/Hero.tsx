@@ -63,7 +63,7 @@ const Hero = () => {
   }, []);
 
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
+    <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-16">
       {/* Spline 3D Background */}
       <div className="absolute inset-0 z-0">
         <iframe
