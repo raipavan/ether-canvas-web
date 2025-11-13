@@ -60,37 +60,18 @@ const Footer = () => {
       <div className="container mx-auto px-4 relative z-10">
         <div className="flex flex-col md:flex-row justify-between items-center gap-6">
           <div className="text-center md:text-left">
-            <h3 className="text-2xl font-bold text-gradient mb-2">MILAD</h3>
+            <h3 className="text-2xl font-bold text-gradient mb-2">Pavan</h3>
             <p className="text-muted-foreground text-sm">
               Crafting the future, one line at a time
             </p>
           </div>
 
-          <nav className="flex gap-6">
-            <button
-              onClick={() => scrollToSection("about")}
-              className="text-muted-foreground hover:text-primary transition-colors duration-300"
-            >
-              About
-            </button>
-            <button
-              onClick={() => scrollToSection("projects")}
-              className="text-muted-foreground hover:text-primary transition-colors duration-300"
-            >
-              Projects
-            </button>
-            <button
-              onClick={() => scrollToSection("contact")}
-              className="text-muted-foreground hover:text-primary transition-colors duration-300"
-            >
-              Contact
-            </button>
-          </nav>
+        
         </div>
 
         <div className="mt-8 pt-8 border-t border-border/30 text-center">
           <p className="text-muted-foreground text-sm">
-            © 2025 Milad. All rights reserved.
+            © 2025 Pavan. All rights reserved.
           </p>
         </div>
       </div>

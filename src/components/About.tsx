@@ -99,7 +99,7 @@ const About = () => {
               <div className="relative w-full h-full rounded-full overflow-hidden glass-strong border-2 border-primary/30 group-hover:scale-105 group-hover:rotate-3 transition-all duration-500">
                 <img
                   src={profileImage}
-                  alt="Milad - Web Developer"
+                  alt="Pavan - Web Developer"
                   className="w-full h-full object-cover"
                 />
               </div>
@@ -112,7 +112,7 @@ const About = () => {
               Passionate Developer
             </h3>
             <p className="text-muted-foreground mb-6 leading-relaxed">
-              With over 5 years of experience in web development, I specialize
+              Experience in web development, I specialize
               in creating stunning, high-performance applications that push the
               boundaries of what's possible on the web. I blend creativity with
               technical expertise to deliver exceptional digital experiences.

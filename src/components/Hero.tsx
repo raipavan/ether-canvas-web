@@ -85,7 +85,7 @@ const Hero = () => {
           ref={headlineRef}
           className="text-5xl md:text-7xl lg:text-8xl font-bold mb-6 text-gradient text-glow-strong"
         >
-          Hi, I'm Milad
+          Hi, I'm Pavan
           <br />
           <span className="text-foreground">Web Developer</span>
         </h1>

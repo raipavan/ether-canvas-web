@@ -56,7 +56,7 @@ const Loader = ({ onLoadComplete }: LoaderProps) => {
       <div className="w-full max-w-md px-8">
         <div className="loader-logo mb-12 text-center">
           <h1 className="text-6xl font-bold text-gradient text-glow-strong mb-2">
-            MILAD
+            Pavan
           </h1>
           <p className="text-muted-foreground text-sm tracking-[0.3em]">
             WEB DEVELOPER
