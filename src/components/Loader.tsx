@@ -11,22 +11,17 @@ const Loader = ({ onLoadComplete }: LoaderProps) => {
   const percentRef = useRef<HTMLSpanElement>(null);
 
   useEffect(() => {
-    const tl = gsap.timeline({
-      onComplete: () => {
-        gsap.to(loaderRef.current, {
-          opacity: 0,
-          scale: 0.9,
-          duration: 0.8,
-          ease: "power2.inOut",
-          onComplete: onLoadComplete,
-        });
-      },
+    // Fade in logo
+    gsap.from(".loader-logo", {
+      opacity: 0,
+      y: -20,
+      duration: 0.5,
     });
 
     // Animate progress bar
-    tl.to(progressBarRef.current, {
+    gsap.to(progressBarRef.current, {
       width: "100%",
-      duration: 2.5,
+      duration: 2,
       ease: "power2.out",
       onUpdate: function () {
         if (percentRef.current) {
@@ -36,16 +31,18 @@ const Loader = ({ onLoadComplete }: LoaderProps) => {
       },
     });
 
-    // Fade in logo
-    tl.from(
-      ".loader-logo",
-      {
+    // Set timeout to complete loading
+    const timer = setTimeout(() => {
+      gsap.to(loaderRef.current, {
         opacity: 0,
-        y: -20,
-        duration: 0.5,
-      },
-      0
-    );
+        scale: 0.9,
+        duration: 0.8,
+        ease: "power2.inOut",
+        onComplete: onLoadComplete,
+      });
+    }, 2200);
+
+    return () => clearTimeout(timer);
   }, [onLoadComplete]);
 
   return (
